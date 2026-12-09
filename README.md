@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![Rank](https://make.fun/badge/gdgeges/famous-last-words-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![Reward](https://make.fun/badge/gdgeges/famous-last-words-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+
 # Famous Last Words Before Prod Breaks
 
 Bounty slug: `u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01`
@@ -35,7 +39,7 @@ and no user input.
 The speaker sounds confident and well-meaning: deleting the production
 database is framed as responsible diligence, a test of the restore
 process. The punchline then reveals that the safety net was never built
-at all — the restore process was only the next ticket, still sitting
+at all - the restore process was only the next ticket, still sitting
 unfinished in the backlog. The disaster is already irreversible by the
 time the second sentence lands, which is exactly what makes it a
 perfect set of famous last words before prod breaks.
